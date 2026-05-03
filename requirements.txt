@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pymongo[srv]
+motor
+pydantic
+pydantic-settings
+apify-client
+python-dotenv
+httpx
+beautifulsoup4
+lxml

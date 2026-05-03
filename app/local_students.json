@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Umair",
+    "email": "umair@example.com",
+    "gpa": 3.8,
+    "major_interest": "CS",
+    "_id": "cb4e61d8-87c3-4938-9d57-c140e6a4e54a"
+  },
+  {
+    "name": "Umair",
+    "email": "umair@example.com",
+    "gpa": 3.8,
+    "major_interest": "CS",
+    "sat_score": null,
+    "preferred_universities": [],
+    "_id": "b9d41113-b925-4328-9c04-d4276361e87b"
+  },
+  {
+    "name": "Umair",
+    "email": "umair@example.com",
+    "gpa": 3.8,
+    "major_interest": "CS",
+    "sat_score": null,
+    "preferred_universities": [],
+    "_id": "e357c8aa-16da-4bc3-861a-1791e31f26e1"
+  }
+]
